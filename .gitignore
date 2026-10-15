@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Secrets and local configuration
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
